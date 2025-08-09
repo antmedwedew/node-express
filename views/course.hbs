@@ -1,0 +1,19 @@
+<div class="course">
+    <h1>{{course.title}}</h1>
+
+    <img src="{{course.img}}" alt="{{course.title}}"/>
+
+    <p class="price">
+        Цена: <span class="js-price">{{course.price}}</span>
+    </p>
+
+    {{#if isAuth}}
+        <div class="course__btns">
+            <a class="btn teal lighten-3" href="/courses/{{course._id}}/edit?allow=true">Редактировать</a>
+            <form action="/cart/add" method="POST">
+                <input type="hidden" name="id" value="{{course._id}}" />
+                <button class="btn green">Купить</button>
+            </form>
+        </div>
+    {{/if}}
+</div>

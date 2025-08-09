@@ -1,0 +1,24 @@
+<h1>Корзина</h1>
+
+<div id="cart">
+    {{#if courses.length}}
+        <ul class="collection">
+            {{#each courses}}
+                <li class="collection-item avatar">
+                    <img src={{img}} alt={{title}} class="circle">
+                    <span class="title">{{title}}</span>
+                    <p>Количество: {{count}} шт</p>
+                    <p>Цена: <span class="js-price-item">{{price}}</span></p>
+                    <button class="secondary-content btn btn-small red js-remove-item" data-id={{id}}>Удалить</button>
+                </li>
+            {{/each}}
+        </ul>
+        <div class="flow-text">Общая сумма: <span class="js-price">{{price}}</span></div>
+
+        <form action="/orders" method="POST" class="form-order">
+            <button class="btn">Сделать заказ</button>
+        </form>
+    {{else}}
+        <p>Корзина пустая</p>
+    {{/if}}
+</div>

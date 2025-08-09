@@ -1,0 +1,74 @@
+.nav-wrapper {
+	padding: 0 1rem;
+}
+
+/*card*/
+.card .card-content .card-title {
+	font-size: 2rem;
+	font-weight: 600;
+}
+
+.price {
+	font-size: 1.5rem;
+	font-weight: 500;
+}
+
+.card-action-flex {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+
+	.btn {
+		margin-bottom: 10px;
+	}
+}
+
+/*course page*/
+.course {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.course h1 {
+	margin-bottom: 2rem;
+}
+
+.course img {
+	max-width: 600px;
+	height: auto;
+}
+
+.course__btns {
+	display: flex;
+	align-items: center;
+
+	a {
+		margin-right: 10px;
+	}
+}
+
+.course-form {
+	margin-bottom: 10px;
+}
+
+/*cart*/
+.collection-item {
+	.title {
+		font-weight: 600;
+	}
+}
+
+.form-order {
+	margin-top: 20px;
+}
+
+/*auth*/
+.auth {
+	margin-top: 30px;
+}
+
+.auth__content-tab {
+	margin-top: 30px;
+}
